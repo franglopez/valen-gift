@@ -7,8 +7,8 @@ HTML, CSS y JS sin dependencias ni build. Todo está en `docs/`.
 
 ## Verla en local
 
-Abre `docs/index.html` en el navegador.
-Con `docs/index.html#abierta` se carga con la puerta ya abierta.
+Abre `docs/index.html` en el navegador. Al tocar la puerta pide una palabra:
+valen `mellon`, `amigo` y `amiga` (se cambian en `docs/script.js`).
 
 ## Cambiar los textos
 

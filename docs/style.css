@@ -91,6 +91,69 @@ h1, h2 {
   color: #d5dbe0;
 }
 
+/* el acertijo de la puerta */
+.colina__texto { width: 100%; max-width: 26rem; }
+
+.acertijo__lema {
+  display: block;
+  font-family: var(--titulo);
+  font-size: clamp(1.7rem, 7vw, 2.6rem);
+  line-height: 1.2;
+  color: var(--lumbre);
+  text-shadow: 0 2px 18px rgba(22, 32, 46, .8);
+}
+
+.acertijo__ayuda {
+  min-height: 3.2em;
+}
+
+.acertijo__fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: 1rem;
+}
+
+.acertijo input,
+.acertijo button {
+  font: inherit;
+  padding: .55rem .9rem;
+  border-radius: 6px;
+}
+
+.acertijo input {
+  flex: 1 1 10rem;
+  min-width: 0;
+  text-align: center;
+  color: var(--lumbre);
+  background: rgba(22, 32, 46, .65);
+  border: 2px solid var(--piedra);
+}
+
+.acertijo button {
+  flex: 1 1 auto;
+  cursor: pointer;
+  color: var(--tinta);
+  background: var(--laton);
+  border: 2px solid var(--laton);
+}
+
+.acertijo input:focus-visible,
+.acertijo button:focus-visible {
+  outline: 3px solid var(--lumbre);
+  outline-offset: 2px;
+}
+
+.acertijo--fallo input {
+  border-color: #e08a6a;
+  animation: negar .35s ease;
+}
+
+@keyframes negar {
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
 /* el marco de piedra, con la luz del hogar detrás */
 .marco {
   position: relative;
@@ -387,4 +450,5 @@ h1, h2 {
   html { scroll-behavior: auto; }
   .puerta, .marco { transition: none; }
   .puerta__pomo { animation: none; }
+  .acertijo--fallo input { animation: none; }
 }

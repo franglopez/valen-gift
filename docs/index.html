@@ -19,12 +19,24 @@
   <!-- ============ La colina y la puerta ============ -->
   <header class="colina" id="colina">
     <div class="colina__texto">
-      <h1>Valen, llama a la puerta</h1>
-      <p>Hay algo para ti al otro lado.</p>
+      <div id="invitacion">
+        <h1>Valen, llama a la puerta</h1>
+        <p>Hay algo para ti al otro lado.</p>
+      </div>
+
+      <form class="acertijo" id="acertijo" hidden novalidate>
+        <label class="acertijo__lema" for="palabra">Habla, amiga, y entra</label>
+        <p class="acertijo__ayuda" id="acertijo-ayuda">La puerta no se abre sin la palabra.</p>
+        <div class="acertijo__fila">
+          <input id="palabra" name="palabra" type="text" autocomplete="off" autocapitalize="none"
+                 autocorrect="off" spellcheck="false" aria-describedby="acertijo-ayuda">
+          <button type="submit">Decir la palabra</button>
+        </div>
+      </form>
     </div>
 
     <div class="marco">
-      <button class="puerta" id="puerta" type="button" aria-label="Abrir la puerta" aria-expanded="false" aria-controls="dentro">
+      <button class="puerta" id="puerta" type="button" aria-label="Llamar a la puerta" aria-controls="dentro">
         <span class="puerta__pomo" aria-hidden="true"></span>
       </button>
     </div>
