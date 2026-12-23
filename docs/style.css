@@ -363,6 +363,13 @@ h1, h2 {
 
 .ruta__etapas p { margin-top: .25rem; }
 
+.ruta__etapas .ruta__horario {
+  margin-top: .5rem;
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--laton);
+}
+
 /* firma */
 .firma {
   margin-top: 5rem;
