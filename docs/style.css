@@ -336,6 +336,15 @@ h1, h2 {
 .entrada__datos dt { font-style: italic; }
 .entrada__datos dd { margin: 0; }
 
+/* la música */
+.musica { margin-top: 3rem; margin-bottom: 0; }
+.musica figcaption {
+  text-align: center;
+  font-style: italic;
+  color: var(--lumbre);
+}
+.musica .video { margin-top: .8rem; }
+
 /* el vídeo */
 .video {
   margin-top: 3rem;

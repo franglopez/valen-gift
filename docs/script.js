@@ -30,6 +30,9 @@
 
   function abrir() {
     raiz.classList.add('abierta');
+    // La música empieza al abrirse la puerta (el toque en el botón lo permite)
+    var musica = document.getElementById('musica');
+    if (!musica.src) musica.src = musica.getAttribute('data-src');
     acertijo.hidden = true;
     invitacion.hidden = false;
     invitacion.querySelector('h1').textContent = 'Pasa, Valen';
