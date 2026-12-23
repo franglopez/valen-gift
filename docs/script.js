@@ -64,6 +64,21 @@
     palabra.select();
   });
 
+  // Al llegar a las entradas, calla la música del camino y empieza el vídeo final
+  var entrada = document.querySelector('.entrada');
+  if ('IntersectionObserver' in window) {
+    var vigia = new IntersectionObserver(function (cosas) {
+      if (!cosas[0].isIntersecting) return;
+      vigia.disconnect();
+      var musica = document.getElementById('musica');
+      var final = document.getElementById('final');
+      // recargar sin autoplay detiene la música y deja el reproductor a mano
+      if (musica.src) musica.src = musica.getAttribute('data-src').replace('autoplay=1', 'autoplay=0');
+      final.src = final.src.split('?')[0] + '?autoplay=1&playsinline=1&rel=0';
+    }, { threshold: 0.5 });
+    vigia.observe(entrada);
+  }
+
   // Cuenta atrás hasta el concierto: domingo 11 de abril de 2027
   var cuenta = document.getElementById('cuenta');
   var hoy = new Date();
