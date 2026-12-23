@@ -362,7 +362,7 @@ h1, h2 {
 }
 
 /* la ruta */
-.ruta { margin-top: 4.5rem; }
+.ruta { margin-top: 4rem; }
 
 .ruta h2 {
   font-size: clamp(1.6rem, 6.5vw, 2.3rem);
@@ -431,6 +431,30 @@ h1, h2 {
   font-style: italic;
   color: var(--laton);
 }
+
+.carta h2 s {
+  display: block;
+  font-size: .6em;
+  color: rgba(58, 42, 24, .55);
+  text-decoration-thickness: 2px;
+}
+
+.ruta__etapas h3 {
+  font-family: var(--titulo);
+  font-style: normal;
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+
+.ruta__etapas .ruta__lugar {
+  margin-top: .1rem;
+  font-style: italic;
+  color: #cdbf9c;
+}
+
+.ruta__etapas .ruta__lugar + p { margin-top: .5rem; }
+
+.ruta + .entrada { margin-top: 4rem; }
 
 /* firma */
 .firma {
